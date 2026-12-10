@@ -33,7 +33,7 @@
 // pads after the punch and weakens the echo (gate C5 was 2).
 // Cycle 2: cut "to anyone"; add "even I" so the inversion
 // lands in the punch itself, and tighten "sends me a code" to
-// "sends the code" (100 chars). "prove it's me" now appears
+// "sends the code" (98 chars). "prove it's me" now appears
 // twice — setup and punch — which is the turn made audible.
 // Cycle 3 (this commit, final): re-read cold against C2. The
 // code-arrival panic needs no backstory, unlike the
