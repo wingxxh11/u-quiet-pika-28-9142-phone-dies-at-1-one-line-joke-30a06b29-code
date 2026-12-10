@@ -50,7 +50,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "At 1%, my bank sends me a code to prove it's me, my phone dies, and now I can't prove it's me to anyone.";
+  "At 1%, my bank sends the code to prove it's me, my phone dies, and now even I can't prove it's me.";
 
 if (entry.length < 1 || entry.length > 140 || entry.trim().length === 0) {
   throw new Error("entry violates the 1-140 char one-line joke gate");
